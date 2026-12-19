@@ -2,7 +2,7 @@
 
 A single-device investigation of **ReasonLabs RAV Endpoint Protection 7.7.12**, its VPN, DNS and EDR components, and a Windows Background Intelligent Transfer Service (BITS) job named **DotSetup Installer**. The affected device was a Huawei laptop. All incident times use Windows local time, UTC+08:00.
 
-The owner reported that ReasonLabs kept coming back after uninstalling it and removing uTorrent Web. On November 25, 2026, Process Monitor captured Windows BITS launching a signed ReasonLabs setup wizard in a uTorrent Web temporary folder. An elevated inventory independently found a saved BITS job configured to invoke that same file. This explains a relaunch path that existed outside the installed antivirus. A separate reinstall earlier that day is consistent with the same path, with its initiating process still unverified.
+The owner reported manually disabling Microsoft Defender to download uTorrent Web after Defender prevented the download, then re-enabling it afterward. The original detection details were not retained. ReasonLabs kept coming back after uninstalling it and removing uTorrent Web. On November 25, 2026, Process Monitor captured Windows BITS launching a signed ReasonLabs setup wizard in a uTorrent Web temporary folder. An elevated inventory independently found a saved BITS job configured to invoke that same file. This explains a relaunch path that existed outside the installed antivirus. A separate reinstall earlier that day is consistent with the same path, with its initiating process still unverified.
 
 The owner canceled the matching job, preserved the installer copies, and used the registered vendor uninstaller. The active RAV components were absent in targeted checks after a normal restart. Microsoft Defender reported normal operation and real-time protection **before** that restart. A disabled service entry remained with its executable missing. The study covers one endpoint and does not establish behavior of all RAV packages.
 
@@ -18,12 +18,12 @@ The owner canceled the matching job, preserved the installer copies, and used th
 
 | Publication details | Status |
 | --- | --- |
-| Report version | 1.0, release candidate |
+| Report version | 1.0.1 |
 | Author and copyright holder | 46n |
 | GitHub owner | 46n |
 | Initial research | November 25, 2026 |
 | Initial publication | November 25, 2026 |
-| Last updated | November 25, 2026 |
+| Last updated | December 19, 2026 |
 | Research scope | One affected Huawei Windows 11 laptop |
 | Verification | Defender Normal with real-time protection before the last restart. Targeted checks found the active product footprint absent after one later normal restart. |
 | Known limitations | BITS launch confirmed at 13:45. The parent behind the 12:54 installation remains inferential. No elevated post-restart Defender or all-users BITS snapshot, extended recurrence monitoring, or multi-device validation. |
