@@ -4,6 +4,7 @@ Dates and times below are Windows local time, **UTC+08:00**. The evidence keys p
 
 | Date and time | Observation | Evidence |
 | --- | --- | --- |
+| Before the original uTorrent Web download (exact time unknown) | Owner reports manually disabling Defender after it prevented the download, then re-enabling it afterward. Clarification supplied December 19, 2026; original detection record unavailable. | Retrospective owner account |
 | 2026-11-02 02:02:41–02:02:45 | Job created at 02:02:41. Transfer and cache creation at 02:02:44. Job modified at 02:02:45. | E1, E5 |
 | 2026-11-19 to 2026-11-25 | Repeated Safer Web DNS Resolver registrations appear in the System query. Its 179 matches span multiple event IDs and do not measure reinstalls. | E3 |
 | 2026-11-25 09:53:39 | rsAssistant registered as automatic LocalSystem. | E3, 7045 / 514753 |
