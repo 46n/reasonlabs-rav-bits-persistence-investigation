@@ -1,5 +1,11 @@
 # Changelog
 
+## 1.0.1 · December 19, 2026
+
+- Documented the owner's retrospective clarification that Microsoft Defender was manually disabled to download uTorrent Web and re-enabled afterward.
+- Clarified that the original detection and protection configuration were not recovered, and that the later passive-mode observation does not establish deliberate Defender tampering or an initial detection failure.
+- The BITS attribution, remediation evidence and verification limitations remain unchanged.
+
 ## 1.0 · November 25, 2026
 
 - Added a safety notice and matching troubleshooting flowcharts in the landing page and removal guide.
