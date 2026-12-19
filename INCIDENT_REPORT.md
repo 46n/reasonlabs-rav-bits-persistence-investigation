@@ -2,7 +2,9 @@
 
 ## Scope and assessment
 
-On one Huawei Windows 11 laptop, the owner reported that RAV Endpoint Protection repeatedly reappeared after removal. Their initial installation of uTorrent Web and previous attempts using the vendor uninstaller, Revo, Autoruns and Safe Mode are owner observations. The original offer screen and exact consent choices were unavailable. The tested RAV product version was **7.7.12**. Scope included the core antivirus, associated EDR, RAV VPN and Safer Web DNS components.
+On one Huawei Windows 11 laptop, the owner reported that RAV Endpoint Protection repeatedly reappeared after removal. Their initial installation of uTorrent Web and previous attempts using the vendor uninstaller, Revo, Autoruns and Safe Mode are owner observations. The original offer screen and exact consent choices were unavailable.
+
+**Initial protection state (owner clarification, December 19, 2026).** The owner reported manually disabling Microsoft Defender because it was preventing the uTorrent Web download, then re-enabling it afterward. The initial protection change was a user action. The original Defender alert, detection name and precise protection configuration were not retained, so the investigation cannot establish whether Defender specifically identified the ReasonLabs package or its BITS notification. The later repeated installation and captured BITS launch remain separate findings. The tested RAV product version was **7.7.12**. Scope included the core antivirus, associated EDR, RAV VPN and Safer Web DNS components.
 
 | Finding | Evidentiary status |
 | --- | --- |
@@ -19,7 +21,7 @@ The job records a completed 2,508,288-byte download from the vendor-associated h
 
 System records document automatic LocalSystem services for EPP, WSC, EDR, VPN and DNS. Snow helper commands included harden and enable during installation and terminate during uninstall. An elevated deletion attempt on one Snow orphan returned error 5. The underlying ACL or self-protection rule responsible was not established. Installed access and service permissions give capabilities, including file inspection and mediation of DNS or VPN traffic. The investigation did not collect evidence demonstrating private content capture, unauthorized access or exfiltration, and did not comprehensively audit those possibilities.
 
-The supported characterization is **persistent unwanted bundled software** on this endpoint, with PUA evaluation appropriate for independent review. Digital signatures are evidence of publisher identity and signed-file integrity. They do not answer the user-consent question or validate the application's warnings, behavior, or any Microsoft endorsement claim. No deception, impersonation, ad injection, credential theft, or malicious intent was independently demonstrated. During installation the baseline report showed Microsoft Defender real-time protection disabled in side-by-side passive mode. The investigation did not establish deliberate security-control tampering.
+The supported characterization is **persistent unwanted bundled software** on this endpoint, with PUA evaluation appropriate for independent review. Digital signatures are evidence of publisher identity and signed-file integrity. They do not answer the user-consent question or validate the application's warnings, behavior, or any Microsoft endorsement claim. No deception, impersonation, ad injection, credential theft, or malicious intent was independently demonstrated. The baseline collected while RAV was installed showed Microsoft Defender real-time protection disabled in side-by-side passive mode. This observation does not establish that RAV deliberately disabled Defender, or that Defender failed to block the initial installation while active. The investigation did not establish deliberate security-control tampering.
 
 ## Remediation and result
 
